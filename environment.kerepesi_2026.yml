@@ -1,0 +1,47 @@
+name: kerepesi_2026
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  # Core runtime
+  - python=3.11
+  - pip
+
+  # Scientific stack used by cometh + notebooks
+  - numpy
+  - pandas
+  - scipy
+  - pyarrow
+
+  # Notebook/EDA
+  - jupyterlab
+  - ipykernel
+  - matplotlib
+  - seaborn
+
+  # ML (used heavily in develop_weighted_nc_clock_bhak.ipynb)
+  - scikit-learn
+
+  # Data/ETL helpers used across cometh scripts
+  - tqdm
+  - duckdb
+  - polars
+  - numba
+
+  # CLI + genomics utilities used elsewhere in this workspace
+  - typer
+  - pysam
+
+  # Build deps for optional C++/pybind11 extension (cometh-beta-engine)
+  - setuptools
+  - wheel
+  - pybind11
+  - compilers
+
+  # Small utilities frequently helpful in this repo
+  - requests
+
+  # If you want to install the local package into the env, uncomment:
+  # - pip:
+  #   - -e .

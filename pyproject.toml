@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel", "pybind11>=2.11", "numpy"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cometh-beta-engine"
+version = "0.1.0"
+description = "C++ accelerated beta-from-mHap engine for cometh/scripts_beta"
+requires-python = ">=3.9"
+dependencies = ["numpy", "pandas", "pyarrow", "scipy"]
+
+[tool.setuptools]
+package-dir = {"" = "."}
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["cometh*"]
+
